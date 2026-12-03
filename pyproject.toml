@@ -12,7 +12,7 @@ dependencies = [
   "uvicorn==0.52.1",
   "ingredient-parser-nlp==2.7.0",
   "recipe-scrapers==15.13.0",
-  "httpx==0.28.1",
+  "httpx==0.29.0",
 ]
 
 [dependency-groups]
